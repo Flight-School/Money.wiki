@@ -1,35 +1,31 @@
 # HUF
 
-```swift
+Forint (HUF)
+
+``` swift
 public enum HUF
 ```
 
-Forint (HUF)
-
-
-## Inheritence
+## Inheritance
 
 [`CurrencyType`](CurrencyType)
 
 ## Properties
 
-### code
+### `code`
 
-```swift
+``` swift
 var code: String
 ```
 
+### `name`
 
-### name
-
-```swift
+``` swift
 var name: String
 ```
 
+### `minorUnit`
 
-### minorUnit
-
-```swift
+``` swift
 var minorUnit: Int
 ```
-

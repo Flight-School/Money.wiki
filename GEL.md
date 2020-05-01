@@ -1,35 +1,31 @@
 # GEL
 
-```swift
+Lari (GEL)
+
+``` swift
 public enum GEL
 ```
 
-Lari (GEL)
-
-
-## Inheritence
+## Inheritance
 
 [`CurrencyType`](CurrencyType)
 
 ## Properties
 
-### code
+### `code`
 
-```swift
+``` swift
 var code: String
 ```
 
+### `name`
 
-### name
-
-```swift
+``` swift
 var name: String
 ```
 
+### `minorUnit`
 
-### minorUnit
-
-```swift
+``` swift
 var minorUnit: Int
 ```
-

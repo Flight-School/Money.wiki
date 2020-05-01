@@ -1,35 +1,31 @@
 # CVE
 
-```swift
+Cabo Verde Escudo (CVE)
+
+``` swift
 public enum CVE
 ```
 
-Cabo Verde Escudo (CVE)
-
-
-## Inheritence
+## Inheritance
 
 [`CurrencyType`](CurrencyType)
 
 ## Properties
 
-### code
+### `code`
 
-```swift
+``` swift
 var code: String
 ```
 
+### `name`
 
-### name
-
-```swift
+``` swift
 var name: String
 ```
 
+### `minorUnit`
 
-### minorUnit
-
-```swift
+``` swift
 var minorUnit: Int
 ```
-

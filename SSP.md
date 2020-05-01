@@ -1,35 +1,31 @@
 # SSP
 
-```swift
+South Sudanese Pound (SSP)
+
+``` swift
 public enum SSP
 ```
 
-South Sudanese Pound (SSP)
-
-
-## Inheritence
+## Inheritance
 
 [`CurrencyType`](CurrencyType)
 
 ## Properties
 
-### code
+### `code`
 
-```swift
+``` swift
 var code: String
 ```
 
+### `name`
 
-### name
-
-```swift
+``` swift
 var name: String
 ```
 
+### `minorUnit`
 
-### minorUnit
-
-```swift
+``` swift
 var minorUnit: Int
 ```
-

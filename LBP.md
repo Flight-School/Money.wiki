@@ -1,35 +1,31 @@
 # LBP
 
-```swift
+Lebanese Pound (LBP)
+
+``` swift
 public enum LBP
 ```
 
-Lebanese Pound (LBP)
-
-
-## Inheritence
+## Inheritance
 
 [`CurrencyType`](CurrencyType)
 
 ## Properties
 
-### code
+### `code`
 
-```swift
+``` swift
 var code: String
 ```
 
+### `name`
 
-### name
-
-```swift
+``` swift
 var name: String
 ```
 
+### `minorUnit`
 
-### minorUnit
-
-```swift
+``` swift
 var minorUnit: Int
 ```
-

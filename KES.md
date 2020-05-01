@@ -1,35 +1,31 @@
 # KES
 
-```swift
+Kenyan Shilling (KES)
+
+``` swift
 public enum KES
 ```
 
-Kenyan Shilling (KES)
-
-
-## Inheritence
+## Inheritance
 
 [`CurrencyType`](CurrencyType)
 
 ## Properties
 
-### code
+### `code`
 
-```swift
+``` swift
 var code: String
 ```
 
+### `name`
 
-### name
-
-```swift
+``` swift
 var name: String
 ```
 
+### `minorUnit`
 
-### minorUnit
-
-```swift
+``` swift
 var minorUnit: Int
 ```
-

@@ -1,35 +1,31 @@
 # MYR
 
-```swift
+Malaysian Ringgit (MYR)
+
+``` swift
 public enum MYR
 ```
 
-Malaysian Ringgit (MYR)
-
-
-## Inheritence
+## Inheritance
 
 [`CurrencyType`](CurrencyType)
 
 ## Properties
 
-### code
+### `code`
 
-```swift
+``` swift
 var code: String
 ```
 
+### `name`
 
-### name
-
-```swift
+``` swift
 var name: String
 ```
 
+### `minorUnit`
 
-### minorUnit
-
-```swift
+``` swift
 var minorUnit: Int
 ```
-

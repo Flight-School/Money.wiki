@@ -1,35 +1,31 @@
 # CLF
 
-```swift
+Unidad de Fomento (CLF)
+
+``` swift
 public enum CLF
 ```
 
-Unidad de Fomento (CLF)
-
-
-## Inheritence
+## Inheritance
 
 [`CurrencyType`](CurrencyType)
 
 ## Properties
 
-### code
+### `code`
 
-```swift
+``` swift
 var code: String
 ```
 
+### `name`
 
-### name
-
-```swift
+``` swift
 var name: String
 ```
 
+### `minorUnit`
 
-### minorUnit
-
-```swift
+``` swift
 var minorUnit: Int
 ```
-

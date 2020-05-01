@@ -1,35 +1,31 @@
 # SHP
 
-```swift
+Saint Helena Pound (SHP)
+
+``` swift
 public enum SHP
 ```
 
-Saint Helena Pound (SHP)
-
-
-## Inheritence
+## Inheritance
 
 [`CurrencyType`](CurrencyType)
 
 ## Properties
 
-### code
+### `code`
 
-```swift
+``` swift
 var code: String
 ```
 
+### `name`
 
-### name
-
-```swift
+``` swift
 var name: String
 ```
 
+### `minorUnit`
 
-### minorUnit
-
-```swift
+``` swift
 var minorUnit: Int
 ```
-

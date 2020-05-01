@@ -1,35 +1,31 @@
 # TWD
 
-```swift
+New Taiwan Dollar (TWD)
+
+``` swift
 public enum TWD
 ```
 
-New Taiwan Dollar (TWD)
-
-
-## Inheritence
+## Inheritance
 
 [`CurrencyType`](CurrencyType)
 
 ## Properties
 
-### code
+### `code`
 
-```swift
+``` swift
 var code: String
 ```
 
+### `name`
 
-### name
-
-```swift
+``` swift
 var name: String
 ```
 
+### `minorUnit`
 
-### minorUnit
-
-```swift
+``` swift
 var minorUnit: Int
 ```
-

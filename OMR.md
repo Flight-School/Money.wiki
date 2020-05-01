@@ -1,35 +1,31 @@
 # OMR
 
-```swift
+Rial Omani (OMR)
+
+``` swift
 public enum OMR
 ```
 
-Rial Omani (OMR)
-
-
-## Inheritence
+## Inheritance
 
 [`CurrencyType`](CurrencyType)
 
 ## Properties
 
-### code
+### `code`
 
-```swift
+``` swift
 var code: String
 ```
 
+### `name`
 
-### name
-
-```swift
+``` swift
 var name: String
 ```
 
+### `minorUnit`
 
-### minorUnit
-
-```swift
+``` swift
 var minorUnit: Int
 ```
-

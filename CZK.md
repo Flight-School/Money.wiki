@@ -1,35 +1,31 @@
 # CZK
 
-```swift
+Czech Koruna (CZK)
+
+``` swift
 public enum CZK
 ```
 
-Czech Koruna (CZK)
-
-
-## Inheritence
+## Inheritance
 
 [`CurrencyType`](CurrencyType)
 
 ## Properties
 
-### code
+### `code`
 
-```swift
+``` swift
 var code: String
 ```
 
+### `name`
 
-### name
-
-```swift
+``` swift
 var name: String
 ```
 
+### `minorUnit`
 
-### minorUnit
-
-```swift
+``` swift
 var minorUnit: Int
 ```
-

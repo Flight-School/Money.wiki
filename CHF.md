@@ -1,35 +1,31 @@
 # CHF
 
-```swift
+Swiss Franc (CHF)
+
+``` swift
 public enum CHF
 ```
 
-Swiss Franc (CHF)
-
-
-## Inheritence
+## Inheritance
 
 [`CurrencyType`](CurrencyType)
 
 ## Properties
 
-### code
+### `code`
 
-```swift
+``` swift
 var code: String
 ```
 
+### `name`
 
-### name
-
-```swift
+``` swift
 var name: String
 ```
 
+### `minorUnit`
 
-### minorUnit
-
-```swift
+``` swift
 var minorUnit: Int
 ```
-

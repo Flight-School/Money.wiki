@@ -1,35 +1,31 @@
 # TTD
 
-```swift
+Trinidad and Tobago Dollar (TTD)
+
+``` swift
 public enum TTD
 ```
 
-Trinidad and Tobago Dollar (TTD)
-
-
-## Inheritence
+## Inheritance
 
 [`CurrencyType`](CurrencyType)
 
 ## Properties
 
-### code
+### `code`
 
-```swift
+``` swift
 var code: String
 ```
 
+### `name`
 
-### name
-
-```swift
+``` swift
 var name: String
 ```
 
+### `minorUnit`
 
-### minorUnit
-
-```swift
+``` swift
 var minorUnit: Int
 ```
-

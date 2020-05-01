@@ -1,35 +1,31 @@
 # BND
 
-```swift
+Brunei Dollar (BND)
+
+``` swift
 public enum BND
 ```
 
-Brunei Dollar (BND)
-
-
-## Inheritence
+## Inheritance
 
 [`CurrencyType`](CurrencyType)
 
 ## Properties
 
-### code
+### `code`
 
-```swift
+``` swift
 var code: String
 ```
 
+### `name`
 
-### name
-
-```swift
+``` swift
 var name: String
 ```
 
+### `minorUnit`
 
-### minorUnit
-
-```swift
+``` swift
 var minorUnit: Int
 ```
-

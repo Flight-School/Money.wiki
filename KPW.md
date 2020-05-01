@@ -1,35 +1,31 @@
 # KPW
 
-```swift
+North Korean Won (KPW)
+
+``` swift
 public enum KPW
 ```
 
-North Korean Won (KPW)
-
-
-## Inheritence
+## Inheritance
 
 [`CurrencyType`](CurrencyType)
 
 ## Properties
 
-### code
+### `code`
 
-```swift
+``` swift
 var code: String
 ```
 
+### `name`
 
-### name
-
-```swift
+``` swift
 var name: String
 ```
 
+### `minorUnit`
 
-### minorUnit
-
-```swift
+``` swift
 var minorUnit: Int
 ```
-

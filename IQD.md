@@ -1,35 +1,31 @@
 # IQD
 
-```swift
+Iraqi Dinar (IQD)
+
+``` swift
 public enum IQD
 ```
 
-Iraqi Dinar (IQD)
-
-
-## Inheritence
+## Inheritance
 
 [`CurrencyType`](CurrencyType)
 
 ## Properties
 
-### code
+### `code`
 
-```swift
+``` swift
 var code: String
 ```
 
+### `name`
 
-### name
-
-```swift
+``` swift
 var name: String
 ```
 
+### `minorUnit`
 
-### minorUnit
-
-```swift
+``` swift
 var minorUnit: Int
 ```
-

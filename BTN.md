@@ -1,35 +1,31 @@
 # BTN
 
-```swift
+Ngultrum (BTN)
+
+``` swift
 public enum BTN
 ```
 
-Ngultrum (BTN)
-
-
-## Inheritence
+## Inheritance
 
 [`CurrencyType`](CurrencyType)
 
 ## Properties
 
-### code
+### `code`
 
-```swift
+``` swift
 var code: String
 ```
 
+### `name`
 
-### name
-
-```swift
+``` swift
 var name: String
 ```
 
+### `minorUnit`
 
-### minorUnit
-
-```swift
+``` swift
 var minorUnit: Int
 ```
-

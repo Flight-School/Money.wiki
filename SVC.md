@@ -1,35 +1,31 @@
 # SVC
 
-```swift
+El Salvador Colon (SVC)
+
+``` swift
 public enum SVC
 ```
 
-El Salvador Colon (SVC)
-
-
-## Inheritence
+## Inheritance
 
 [`CurrencyType`](CurrencyType)
 
 ## Properties
 
-### code
+### `code`
 
-```swift
+``` swift
 var code: String
 ```
 
+### `name`
 
-### name
-
-```swift
+``` swift
 var name: String
 ```
 
+### `minorUnit`
 
-### minorUnit
-
-```swift
+``` swift
 var minorUnit: Int
 ```
-
