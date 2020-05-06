@@ -141,14 +141,6 @@ Subtracts one monetary amount from another.
 public static func -=(lhs: inout Money<Currency>, rhs: Money<Currency>)
 ```
 
-### `-(value:)`
-
-Subtracts one monetary amount from another.
-
-``` swift
-public static prefix func -(value: Money<Currency>) -> Money<Currency>
-```
-
 ### `*(lhs:rhs:)`
 
 The product of a monetary amount and a scalar value.
@@ -233,6 +225,14 @@ Multiplies a monetary amount by a scalar value.
 
 ``` swift
 public static func *=(lhs: inout Money<Currency>, rhs: Int)
+```
+
+### `-(value:)`
+
+Subtracts one monetary amount from another.
+
+``` swift
+public static prefix func -(value: Money<Currency>) -> Money<Currency>
 ```
 
 ### `encode(to:)`
