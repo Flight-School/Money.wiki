@@ -104,6 +104,7 @@
   - [MYR](MYR)
   - [MZN](MZN)
   - [Money](Money)
+  - [MoneyDecodingOptions](MoneyDecodingOptions)
   - [NAD](NAD)
   - [NGN](NGN)
   - [NIO](NIO)
