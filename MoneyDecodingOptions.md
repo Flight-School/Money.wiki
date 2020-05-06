@@ -43,24 +43,24 @@ let requireExplicitCurrency
 By default, `Money` values are decoded from single values
 using the associated `Currency` type.
 
-### `requireStringAmounts`
+### `requireStringAmount`
 
 Throws an error when attempting to decode
 `amount` from a floating-point number.
 
 ``` swift
-let requireStringAmounts
+let requireStringAmount
 ```
 
 > Important: Foundation decoders currently decode number values using binary floating-point number type, which cannot precisely express certain values. Monetary amounts can, however, be precisely decoded from string values.
 
 > Bug: See https://bugs.swift.org/browse/SR-7054.
 
-### `roundFloatingPointAmounts`
+### `roundFloatingPointAmount`
 
 Rounds `amount` to the number of places of the minor currency unit
 when decoding from a floating-point number.
 
 ``` swift
-let roundFloatingPointAmounts
+let roundFloatingPointAmount
 ```
