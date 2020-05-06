@@ -31,15 +31,17 @@ public init(rawValue: Int)
 let rawValue: Int
 ```
 
-### `allowSingleValues`
+### `requireExplicitCurrency`
 
-Allows `Money` values to be decoded from string and number values,
-in addition to keyed containers,
-using the associated `Currency` type.
+Throws a `DecodingError` when attempting to decode
+a `Money` value from a string or number value.
 
 ``` swift
-let allowSingleValues
+let requireExplicitCurrency
 ```
+
+By default, `Money` values are decoded from single values
+using the associated `Currency` type.
 
 ### `requireStringAmounts`
 
