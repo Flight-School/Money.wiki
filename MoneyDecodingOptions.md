@@ -52,7 +52,7 @@ Throws an error when attempting to decode
 let requireStringAmount
 ```
 
-> Important: Foundation decoders currently decode number values using binary floating-point number type, which cannot precisely express certain values. Monetary amounts can, however, be precisely decoded from string values.
+> Important: Foundation decoders currently decode number values using a binary floating-point number type, which cannot precisely express certain values. Specify this option to require monetary amounts to be decoded precisely from string representations.
 
 > Bug: See https://bugs.swift.org/browse/SR-7054.
 
