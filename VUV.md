@@ -8,7 +8,7 @@ public enum VUV
 
 ## Inheritance
 
-[`CurrencyType`](CurrencyType)
+[`CurrencyType`](./CurrencyType)
 
 ## Properties
 

@@ -8,7 +8,7 @@ public enum CLF
 
 ## Inheritance
 
-[`CurrencyType`](CurrencyType)
+[`CurrencyType`](./CurrencyType)
 
 ## Properties
 

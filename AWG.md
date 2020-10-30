@@ -8,7 +8,7 @@ public enum AWG
 
 ## Inheritance
 
-[`CurrencyType`](CurrencyType)
+[`CurrencyType`](./CurrencyType)
 
 ## Properties
 

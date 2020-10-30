@@ -8,7 +8,7 @@ public enum PLN
 
 ## Inheritance
 
-[`CurrencyType`](CurrencyType)
+[`CurrencyType`](./CurrencyType)
 
 ## Properties
 

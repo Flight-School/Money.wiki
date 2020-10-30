@@ -8,7 +8,7 @@ public enum LBP
 
 ## Inheritance
 
-[`CurrencyType`](CurrencyType)
+[`CurrencyType`](./CurrencyType)
 
 ## Properties
 

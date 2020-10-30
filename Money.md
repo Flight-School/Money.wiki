@@ -40,9 +40,9 @@ Creates a new value from the given floating-point literal.
 public init(floatLiteral value: Double)
 ```
 
-> Important: Swift floating-point literals are currently initialized using binary floating-point number type, which cannot precisely express certain values. As a workaround, monetary amounts initialized from a floating-point literal are rounded to the number of places of the minor currency unit. To express a smaller fractional monetary amount, initialize from a string literal or decimal value instead.
+> 
 
-> Bug: See https://bugs.swift.org/browse/SR-920
+> 
 
 ### `init(unicodeScalarLiteral:)`
 
@@ -165,7 +165,7 @@ The product of a monetary amount and a scalar value.
 public static func *(lhs: Money<Currency>, rhs: Double) -> Money<Currency>
 ```
 
-> Important: Multiplying a monetary amount by a floating-point number results in an amount rounded to the number of places of the minor currency unit. To produce a smaller fractional monetary amount, multiply by a `Decimal` value instead.
+> 
 
 ### `*(lhs:rhs:)`
 
@@ -191,7 +191,7 @@ The product of a monetary amount and a scalar value.
 public static func *(lhs: Double, rhs: Money<Currency>) -> Money<Currency>
 ```
 
-> Important: Multiplying a monetary amount by a floating-point number results in an amount rounded to the number of places of the minor currency unit. To produce a smaller fractional monetary amount, multiply by a `Decimal` value instead.
+> 
 
 ### `*(lhs:rhs:)`
 

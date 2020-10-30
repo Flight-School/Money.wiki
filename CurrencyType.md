@@ -8,7 +8,7 @@ public protocol CurrencyType
 
 ## Requirements
 
-## code
+### code
 
 The three letter ISO 4217 currency code.
 
@@ -16,7 +16,7 @@ The three letter ISO 4217 currency code.
 var code: String
 ```
 
-## name
+### name
 
 The name of the currency.
 
@@ -24,7 +24,7 @@ The name of the currency.
 var name: String
 ```
 
-## minorUnit
+### minorUnit
 
 The number of decimal places used to express
 any minor units for the currency.
